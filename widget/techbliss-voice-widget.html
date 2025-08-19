@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TechBliss Voice Widget</title>
+</head>
+<body>
+<div>
+  <button id="speakBtn">🎤 Speak</button>
+  <div id="log"></div>
+</div>
+<script>
+const RASA_URL = "https://YOUR-RENDER-RASA-URL/webhooks/rest/webhook";
+function addLog(sender, text){
+  const div = document.createElement("div");
+  div.textContent = sender + ": " + text;
+  document.getElementById("log").appendChild(div);
+}
+</script>
+</body>
+</html>

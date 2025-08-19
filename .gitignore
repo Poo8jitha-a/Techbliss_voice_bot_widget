@@ -1,0 +1,18 @@
+# Ignore Python virtual environments
+rasa_env/
+venv/
+.env/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Rasa models/logs
+models/
+*.db
+*.rasa
+logs/
+
+# Ignore OS/system files
+.DS_Store
+Thumbs.db

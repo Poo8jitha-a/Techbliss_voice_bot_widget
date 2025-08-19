@@ -1,0 +1,6 @@
+version: "3.1"
+stories:
+- story: ask products
+  steps:
+  - intent: ask_products
+  - action: action_list_products

@@ -1,0 +1,26 @@
+version: "3.1"
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+
+- intent: ask_products
+  examples: |
+    - what products do you offer?
+    - tell me your products
+
+- intent: ask_services
+  examples: |
+    - what services do you provide?
+    - list services
+
+- intent: ask_packages
+  examples: |
+    - what are your packages?
+    - pricing packages
+
+- intent: ask_contact
+  examples: |
+    - contact details
+    - how do I reach you

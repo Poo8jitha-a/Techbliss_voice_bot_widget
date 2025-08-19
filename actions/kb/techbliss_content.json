@@ -1,0 +1,9 @@
+{
+  "products": ["Google Workspace", "Microsoft 365", "Zoho Mail", "Hybrid Mail"],
+  "services": ["AI Automation", "Business Growth", "Telecom"],
+  "packages": ["Starter", "Growth", "Pro"],
+  "contact": {
+    "email": "info@techbliss.in",
+    "phone": "+91-9240255046"
+  }
+}

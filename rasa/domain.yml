@@ -1,0 +1,21 @@
+version: "3.1"
+intents:
+  - greet
+  - goodbye
+  - ask_products
+  - ask_services
+  - ask_packages
+  - ask_contact
+
+responses:
+  utter_greet:
+    - text: "Hi! I’m the TechBliss Assistant. I can help with products, services, pricing packages, and contact info."
+
+  utter_goodbye:
+    - text: "Thanks for visiting TechBliss. Bye!"
+
+actions:
+  - action_list_products
+  - action_list_services
+  - action_list_packages
+  - action_contact_info
